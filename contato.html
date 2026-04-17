@@ -51,7 +51,7 @@
     <div class="container mt-3">
       <h3>Contato</h3>
       <form class="row g-3">
-        <!--Nome-->
+        <!--Nome do produto-->
         <div class="col-md-7 col-sm-12">
           <div class="form-floating">
             <input
@@ -62,44 +62,37 @@
               placeholder="Nome completo"
               required
             />
-            <label for="nome">Nome completo</label>
+            <label for="nome">Nome do produto</label>
           </div>
         </div>
-        <!--E-mail-->
+        <!--Valor do produto-->
         <div class="col-md-5 col-sm-12">
           <div class="form-floating">
             <input
-              type="email"
-              name="email"
-              id="email"
+              step="0.5"
+              type="number"
+              name="vp"
+              id="vp"
               class="form-control"
-              placeholder="E-mail"
+              placeholder="Vp"
               required
             />
-            <label for="email">E-mail</label>
+            <label for="vp">Valor do produto</label>
           </div>
         </div>
 
-        <!--Senha-->
+        <!--Quantidade-->
         <div class="col-md-4 col-sm-12">
           <div class="form-floating">
             <input
-              type="password"
-              name="senha"
-              id="senha"
+              type="number"
+              name="qt"
+              id="qt"
               class="form-control"
-              placeholder="Senha"
+              placeholder="Qt"
               required
             />
-            <label for="senha">Senha</label>
-          </div>
-        </div>
-
-        <!--Data de Nascimento-->
-        <div class="col-md-4 col-sm-12">
-          <div class="form-floating">
-            <input type="date" name="data" id="data" class="form-control" />
-            <label for="data">Data de nascimento</label>
+            <label for="qt">Quantidade</label>
           </div>
         </div>
 
@@ -112,32 +105,27 @@
               required
             >
               <option value="" selected disabled>Selecione</option>
-              <option value="frontend">Frontend</option>
-              <option value="backend">Backend</option>
+              <option value="pc">PC</option>
+              <option value="celular">Celular</option>
+              <option value="tv">TV</option>
             </select>
             <label for="categoria">Categoria</label>
           </div>
         </div>
 
         <div class="col-md-4 col-sm-12">
-          <label class="form-label d-block">Tipo</label>
+          <label class="form-label d-block">Fabricado em:</label>
           <div class="form-check form-check-inline">
-            <input
-              type="radio"
-              name="tipo"
-              id="aluno"
-              class="form-check-input"
-            />
-            <label for="aluno" class="form-check-label">Aluno</label>
+            <input type="radio" name="tipo" id="rj" class="form-check-input" />
+            <label for="rj" class="form-check-label">RJ</label>
           </div>
           <div class="form-check form-check-inline">
-            <input
-              type="radio"
-              name="tipo"
-              id="professor"
-              class="form-check-input"
-            />
-            <label for="professor" class="form-check-label">Professor</label>
+            <input type="radio" name="tipo" id="mg" class="form-check-input" />
+            <label for="mg" class="form-check-label">MG</label>
+          </div>
+          <div class="form-check form-check-inline">
+            <input type="radio" name="tipo" id="sp" class="form-check-input" />
+            <label for="sp" class="form-check-label">SP</label>
           </div>
         </div>
         <div class="col-md-4 col-sm-12">
